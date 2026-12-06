@@ -1,0 +1,137 @@
+[
+  {
+    "_id": 1,
+    "nome": "Caixão Bronze Standard",
+    "valor": 1200.0,
+    "tipo": "produto",
+    "quantidade": 15,
+    "classificacao": "caixao",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 2,
+    "nome": "Caixão Mogno Premium",
+    "valor": 3500.0,
+    "tipo": "produto",
+    "quantidade": 8,
+    "classificacao": "caixao",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 3,
+    "nome": "Caixão Pinus Simples",
+    "valor": 600.0,
+    "tipo": "produto",
+    "quantidade": 20,
+    "classificacao": "caixao",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 4,
+    "nome": "Caixão Carvalho Luxo",
+    "valor": 5000.0,
+    "tipo": "produto",
+    "quantidade": 5,
+    "classificacao": "caixao",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 5,
+    "nome": "Caixão Mogno Premium Plus",
+    "valor": 4200.0,
+    "tipo": "produto",
+    "quantidade": 6,
+    "classificacao": "caixao",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 6,
+    "nome": "Arranjo de Rosas",
+    "valor": 350.0,
+    "tipo": "produto",
+    "quantidade": 30,
+    "classificacao": "flores",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 7,
+    "nome": "Coroa de Flores",
+    "valor": 520.0,
+    "tipo": "produto",
+    "quantidade": 25,
+    "classificacao": "flores",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 8,
+    "nome": "Translado Local",
+    "valor": 5.0,
+    "tipo": "servico",
+    "quantidade": 99,
+    "classificacao": "translado",
+    "unidade_medida": "km"
+  },
+  {
+    "_id": 9,
+    "nome": "Translado Interestadual",
+    "valor": 8.0,
+    "tipo": "servico",
+    "quantidade": 99,
+    "classificacao": "translado",
+    "unidade_medida": "km"
+  },
+  {
+    "_id": 10,
+    "nome": "Uso de Câmara Ardente",
+    "valor": 800.0,
+    "tipo": "servico",
+    "quantidade": 10,
+    "classificacao": "velorio",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 11,
+    "nome": "Velório Capela Simples",
+    "valor": 1000.0,
+    "tipo": "servico",
+    "quantidade": 5,
+    "classificacao": "velorio",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 12,
+    "nome": "Mortalha Standard",
+    "valor": 180.0,
+    "tipo": "produto",
+    "quantidade": 40,
+    "classificacao": "mortalha",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 13,
+    "nome": "Mortalha Premium",
+    "valor": 350.0,
+    "tipo": "produto",
+    "quantidade": 20,
+    "classificacao": "mortalha",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 14,
+    "nome": "Tanatopraxia Básica",
+    "valor": 700.0,
+    "tipo": "servico",
+    "quantidade": 99,
+    "classificacao": "tanatopraxia",
+    "unidade_medida": "unidade"
+  },
+  {
+    "_id": 15,
+    "nome": "Tanatopraxia Completa",
+    "valor": 1200.0,
+    "tipo": "servico",
+    "quantidade": 99,
+    "classificacao": "tanatopraxia",
+    "unidade_medida": "unidade"
+  }
+]

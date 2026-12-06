@@ -1,0 +1,2679 @@
+[
+  {
+    "_id": 1,
+    "cliente_cpf": "11122233344",
+    "data_inicio": {
+      "$date": "2025-01-10T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "valor_contrato": 2650.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "87654321099",
+        "nome": "Carla Souza",
+        "data_nascimento": {
+          "$date": "2008-03-22T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-01-10T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "98765432100",
+        "nome": "Bruno Souza",
+        "data_nascimento": {
+          "$date": "2005-06-10T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-01-10T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 10,
+        "quantidade": 1,
+        "valor": 800.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 1,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-01-10T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 2,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-02-12T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 3,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-03-12T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 4,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-04-12T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 5,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-05-10T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 6,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-06-13T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 7,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-07-11T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 8,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-08-16T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 9,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-09-16T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 10,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-10-15T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 11,
+        "valor": 220.83,
+        "data_pagamento": {
+          "$date": "2025-11-11T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 12,
+        "valor": 220.87,
+        "data_pagamento": {
+          "$date": "2025-12-12T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "cliente_cpf": "22233344455",
+    "data_inicio": {
+      "$date": "2025-01-25T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-01-25T00:00:00Z"
+    },
+    "valor_contrato": 3880.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "76543210988",
+        "nome": "Helena Lima",
+        "data_nascimento": {
+          "$date": "1968-09-15T00:00:00Z"
+        },
+        "parentesco": "conjuge",
+        "valor_adicional_dependente": 200.0,
+        "data_inicio": {
+          "$date": "2025-01-25T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 13,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-01-27T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 14,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-02-27T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 15,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-03-31T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 16,
+        "valor": 323.33,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "cancelado"
+      },
+      {
+        "id_pagamento": 17,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-05-30T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 18,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-06-27T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 19,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-07-27T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 20,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-08-26T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 21,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-10-01T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 22,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-10-27T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 23,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-11-25T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 24,
+        "valor": 323.37,
+        "data_pagamento": {
+          "$date": "2025-12-29T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 25,
+        "valor": 323.33,
+        "data_pagamento": {
+          "$date": "2025-04-26T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "cliente_cpf": "33344455566",
+    "data_inicio": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "valor_contrato": 2840.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "43210987655",
+        "nome": "Marcos Costa",
+        "data_nascimento": {
+          "$date": "1970-07-07T00:00:00Z"
+        },
+        "parentesco": "conjuge",
+        "valor_adicional_dependente": 200.0,
+        "data_inicio": {
+          "$date": "2025-02-14T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "54321098766",
+        "nome": "Julia Costa",
+        "data_nascimento": {
+          "$date": "1998-11-12T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-02-14T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "65432109877",
+        "nome": "Pedro Costa",
+        "data_nascimento": {
+          "$date": "1995-04-30T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-02-14T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 7,
+        "quantidade": 2,
+        "valor": 1040.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 26,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-02-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 27,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-03-14T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 28,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-04-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 29,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-05-14T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 30,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-06-14T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 31,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-07-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 32,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-08-17T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 33,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-09-14T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 34,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-10-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 35,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-11-18T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 36,
+        "valor": 236.67,
+        "data_pagamento": {
+          "$date": "2025-12-15T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "cliente_cpf": "44455566677",
+    "data_inicio": {
+      "$date": "2025-03-05T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-03-05T00:00:00Z"
+    },
+    "valor_contrato": 1300.0,
+    "status": "cancelado",
+    "data_obito": null,
+    "dependentes": [],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 8,
+        "quantidade": 20,
+        "valor": 100.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 37,
+        "valor": 108.33,
+        "data_pagamento": {
+          "$date": "2025-03-06T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 38,
+        "valor": 108.33,
+        "data_pagamento": {
+          "$date": "2025-04-07T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 39,
+        "valor": 108.33,
+        "data_pagamento": {
+          "$date": "2025-05-09T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "cliente_cpf": "55566677788",
+    "data_inicio": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "valor_contrato": 6650.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "21098765433",
+        "nome": "Sofia Ferreira",
+        "data_nascimento": {
+          "$date": "2013-08-19T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-03-20T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "32109876544",
+        "nome": "Tiago Ferreira",
+        "data_nascimento": {
+          "$date": "2010-01-05T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-03-20T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 4,
+        "quantidade": 1,
+        "valor": 5000.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 40,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-03-22T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 41,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-04-21T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 42,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-05-25T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 43,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-06-22T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 44,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-07-26T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 45,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-08-24T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 46,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-09-21T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 47,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-10-24T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 48,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-11-25T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 49,
+        "valor": 554.17,
+        "data_pagamento": {
+          "$date": "2025-12-22T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 6,
+    "cliente_cpf": "66677788899",
+    "data_inicio": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-04-08T00:00:00Z"
+    },
+    "valor_contrato": 6900.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "10987654322",
+        "nome": "Renata Pereira",
+        "data_nascimento": {
+          "$date": "1972-05-25T00:00:00Z"
+        },
+        "parentesco": "conjuge",
+        "valor_adicional_dependente": 200.0,
+        "data_inicio": {
+          "$date": "2025-04-08T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 9,
+        "quantidade": 250,
+        "valor": 2000.0
+      },
+      {
+        "id_recurso": 15,
+        "quantidade": 1,
+        "valor": 1200.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 50,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-04-13T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 51,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-05-12T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 52,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-06-11T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 53,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-07-08T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 54,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-08-10T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 55,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-09-11T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 56,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-10-13T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 57,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-11-08T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 58,
+        "valor": 575.0,
+        "data_pagamento": {
+          "$date": "2025-12-10T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 7,
+    "cliente_cpf": "77788899900",
+    "data_inicio": {
+      "$date": "2025-05-15T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "valor_contrato": 1550.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 59,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-05-19T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 60,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-06-17T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 61,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-07-18T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 62,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-08-16T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 63,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-09-16T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 64,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-10-16T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 65,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-11-19T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 66,
+        "valor": 129.17,
+        "data_pagamento": {
+          "$date": "2025-12-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 8,
+    "cliente_cpf": "88899900011",
+    "data_inicio": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-06-01T00:00:00Z"
+    },
+    "valor_contrato": 5820.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "19876543211",
+        "nome": "Felipe Mota",
+        "data_nascimento": {
+          "$date": "1999-02-14T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-06-01T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "29876543212",
+        "nome": "Amanda Mota",
+        "data_nascimento": {
+          "$date": "2001-06-30T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-06-01T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 5,
+        "quantidade": 1,
+        "valor": 4200.0
+      },
+      {
+        "id_recurso": 7,
+        "quantidade": 1,
+        "valor": 520.0
+      },
+      {
+        "id_recurso": 10,
+        "quantidade": 1,
+        "valor": 800.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 67,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-06-02T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 68,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-07-04T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 69,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-08-02T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 70,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 71,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-10-06T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 72,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-11-06T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 73,
+        "valor": 485.0,
+        "data_pagamento": {
+          "$date": "2025-12-01T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 9,
+    "cliente_cpf": "99900011122",
+    "data_inicio": {
+      "$date": "2025-07-19T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "valor_contrato": 960.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "39876543213",
+        "nome": "Vera Santos",
+        "data_nascimento": {
+          "$date": "1965-10-10T00:00:00Z"
+        },
+        "parentesco": "mae",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-07-19T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 74,
+        "valor": 80.0,
+        "data_pagamento": {
+          "$date": "2025-07-24T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 75,
+        "valor": 80.0,
+        "data_pagamento": {
+          "$date": "2025-08-23T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 76,
+        "valor": 80.0,
+        "data_pagamento": {
+          "$date": "2025-09-20T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 77,
+        "valor": 80.0,
+        "data_pagamento": {
+          "$date": "2025-10-24T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 78,
+        "valor": 80.0,
+        "data_pagamento": {
+          "$date": "2025-11-23T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 79,
+        "valor": 80.0,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  },
+  {
+    "_id": 10,
+    "cliente_cpf": "10011122233",
+    "data_inicio": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "valor_contrato": 8680.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "49876543214",
+        "nome": "Lucas Nascimento",
+        "data_nascimento": {
+          "$date": "2000-03-03T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-08-03T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "59876543215",
+        "nome": "Laura Nascimento",
+        "data_nascimento": {
+          "$date": "2003-07-21T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-08-03T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "69876543216",
+        "nome": "Joao Nascimento",
+        "data_nascimento": {
+          "$date": "1940-12-01T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-08-03T00:00:00Z"
+        },
+        "data_obito": {
+          "$date": "2025-11-03T00:00:00Z"
+        }
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 4,
+        "quantidade": 1,
+        "valor": 5000.0
+      },
+      {
+        "id_recurso": 9,
+        "quantidade": 250,
+        "valor": 2000.0
+      },
+      {
+        "id_recurso": 15,
+        "quantidade": 1,
+        "valor": 1200.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 80,
+        "valor": 723.33,
+        "data_pagamento": {
+          "$date": "2025-08-08T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 81,
+        "valor": 723.33,
+        "data_pagamento": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 82,
+        "valor": 723.33,
+        "data_pagamento": {
+          "$date": "2025-10-09T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 83,
+        "valor": 723.33,
+        "data_pagamento": {
+          "$date": "2025-11-07T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 84,
+        "valor": 723.33,
+        "data_pagamento": {
+          "$date": "2025-12-06T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 11,
+    "cliente_cpf": "10111222333",
+    "data_inicio": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "valor_contrato": 3850.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 85,
+        "valor": 320.83,
+        "data_pagamento": {
+          "$date": "2025-09-24T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 86,
+        "valor": 320.83,
+        "data_pagamento": {
+          "$date": "2025-10-26T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 87,
+        "valor": 320.83,
+        "data_pagamento": {
+          "$date": "2025-11-28T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 88,
+        "valor": 320.83,
+        "data_pagamento": {
+          "$date": "2025-12-27T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 12,
+    "cliente_cpf": "10211222334",
+    "data_inicio": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-10-11T00:00:00Z"
+    },
+    "valor_contrato": 2050.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 8,
+        "quantidade": 30,
+        "valor": 150.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 89,
+        "valor": 170.83,
+        "data_pagamento": {
+          "$date": "2025-10-16T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 90,
+        "valor": 170.83,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      },
+      {
+        "id_pagamento": 91,
+        "valor": 170.83,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  },
+  {
+    "_id": 13,
+    "cliente_cpf": "11122233344",
+    "data_inicio": {
+      "$date": "2024-06-01T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "valor_contrato": 780.0,
+    "status": "cancelado",
+    "data_obito": null,
+    "dependentes": [],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 92,
+        "valor": 65.0,
+        "data_pagamento": {
+          "$date": "2024-06-05T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 93,
+        "valor": 65.0,
+        "data_pagamento": {
+          "$date": "2024-07-06T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 94,
+        "valor": 65.0,
+        "data_pagamento": {
+          "$date": "2024-08-01T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 95,
+        "valor": 65.0,
+        "data_pagamento": {
+          "$date": "2024-09-03T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 96,
+        "valor": 65.0,
+        "data_pagamento": {
+          "$date": "2024-10-01T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 14,
+    "cliente_cpf": "31000000137",
+    "data_inicio": {
+      "$date": "2025-02-02T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-02-02T00:00:00Z"
+    },
+    "valor_contrato": 6080.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50001409215",
+        "nome": "Rita Teixeira",
+        "data_nascimento": {
+          "$date": "1945-05-02T00:00:00Z"
+        },
+        "parentesco": "mae",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-02-02T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 5,
+        "quantidade": 1,
+        "valor": 4200.0
+      },
+      {
+        "id_recurso": 7,
+        "quantidade": 1,
+        "valor": 520.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 97,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-02-08T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 98,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-03-07T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 99,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-04-02T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 100,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-05-03T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 101,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-06-08T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 102,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-07-03T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 103,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-08-03T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 104,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 105,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-10-05T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 106,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-11-05T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de credito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 107,
+        "valor": 506.67,
+        "data_pagamento": {
+          "$date": "2025-12-04T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 15,
+    "cliente_cpf": "31007919644",
+    "data_inicio": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-04-20T00:00:00Z"
+    },
+    "valor_contrato": 5180.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50001518391",
+        "nome": "Pedro Moura",
+        "data_nascimento": {
+          "$date": "2002-04-09T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-04-20T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50001527564",
+        "nome": "Ana Moura",
+        "data_nascimento": {
+          "$date": "2005-05-17T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-04-20T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50001536737",
+        "nome": "Beatriz Moura",
+        "data_nascimento": {
+          "$date": "2009-02-01T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-04-20T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 108,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-04-25T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 109,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-05-21T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 110,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-06-24T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 111,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-07-25T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 112,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-08-26T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 113,
+        "valor": 431.67,
+        "data_pagamento": {
+          "$date": "2025-09-21T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 114,
+        "valor": 431.67,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      },
+      {
+        "id_pagamento": 115,
+        "valor": 431.67,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      },
+      {
+        "id_pagamento": 116,
+        "valor": 431.67,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  },
+  {
+    "_id": 16,
+    "cliente_cpf": "31015838662",
+    "data_inicio": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-05-05T00:00:00Z"
+    },
+    "valor_contrato": 5570.0,
+    "status": "cancelado",
+    "data_obito": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "dependentes": [
+      {
+        "cpf": "50001645913",
+        "nome": "Mateus Rocha",
+        "data_nascimento": {
+          "$date": "2010-05-24T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-05-05T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 5,
+        "quantidade": 1,
+        "valor": 4200.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 7,
+        "quantidade": 1,
+        "valor": 520.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 117,
+        "valor": 464.17,
+        "data_pagamento": {
+          "$date": "2025-05-09T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 118,
+        "valor": 464.17,
+        "data_pagamento": {
+          "$date": "2025-06-07T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 119,
+        "valor": 464.17,
+        "data_pagamento": {
+          "$date": "2025-07-07T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 120,
+        "valor": 464.17,
+        "data_pagamento": {
+          "$date": "2025-08-11T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 17,
+    "cliente_cpf": "31023758325",
+    "data_inicio": {
+      "$date": "2025-06-18T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "valor_contrato": 2600.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50001755089",
+        "nome": "Ana Araújo",
+        "data_nascimento": {
+          "$date": "2000-01-24T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-06-18T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50001764262",
+        "nome": "Clara Araújo",
+        "data_nascimento": {
+          "$date": "2016-11-26T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-06-18T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 121,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-06-22T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 122,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-07-21T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 123,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-08-22T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 124,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-09-20T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 125,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-10-18T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 126,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-11-18T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 127,
+        "valor": 216.67,
+        "data_pagamento": {
+          "$date": "2025-12-23T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 18,
+    "cliente_cpf": "31031677333",
+    "data_inicio": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "valor_contrato": 2610.0,
+    "status": "cancelado",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50001873438",
+        "nome": "João Duarte",
+        "data_nascimento": {
+          "$date": "1976-11-19T00:00:00Z"
+        },
+        "parentesco": "conjuge",
+        "valor_adicional_dependente": 200.0,
+        "data_inicio": {
+          "$date": "2025-07-07T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50001882611",
+        "nome": "Clara Duarte",
+        "data_nascimento": {
+          "$date": "1939-01-10T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-07-07T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50001891784",
+        "nome": "Ana Duarte",
+        "data_nascimento": {
+          "$date": "2002-07-19T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-07-07T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 128,
+        "valor": 217.5,
+        "data_pagamento": {
+          "$date": "2025-07-12T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 129,
+        "valor": 217.5,
+        "data_pagamento": {
+          "$date": "2025-08-11T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 19,
+    "cliente_cpf": "31039596423",
+    "data_inicio": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "valor_contrato": 3150.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002000960",
+        "nome": "Clara Menezes",
+        "data_nascimento": {
+          "$date": "2017-10-15T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-08-12T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 10,
+        "quantidade": 1,
+        "valor": 800.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 130,
+        "valor": 262.5,
+        "data_pagamento": {
+          "$date": "2025-08-18T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 131,
+        "valor": 262.5,
+        "data_pagamento": {
+          "$date": "2025-09-16T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 132,
+        "valor": 262.5,
+        "data_pagamento": {
+          "$date": "2025-10-18T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 133,
+        "valor": 262.5,
+        "data_pagamento": {
+          "$date": "2025-11-12T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 134,
+        "valor": 262.5,
+        "data_pagamento": {
+          "$date": "2025-12-17T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 20,
+    "cliente_cpf": "31047514853",
+    "data_inicio": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "valor_contrato": 2875.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002110136",
+        "nome": "Mateus Prado",
+        "data_nascimento": {
+          "$date": "1946-04-19T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-08-28T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 7,
+        "quantidade": 2,
+        "valor": 1040.0
+      },
+      {
+        "id_recurso": 8,
+        "quantidade": 15,
+        "valor": 75.0
+      },
+      {
+        "id_recurso": 10,
+        "quantidade": 1,
+        "valor": 800.0
+      },
+      {
+        "id_recurso": 12,
+        "quantidade": 1,
+        "valor": 180.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 135,
+        "valor": 239.58,
+        "data_pagamento": {
+          "$date": "2025-08-30T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 136,
+        "valor": 239.58,
+        "data_pagamento": {
+          "$date": "2025-09-30T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 137,
+        "valor": 239.58,
+        "data_pagamento": {
+          "$date": "2025-11-02T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 138,
+        "valor": 239.58,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      },
+      {
+        "id_pagamento": 139,
+        "valor": 239.58,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  },
+  {
+    "_id": 21,
+    "cliente_cpf": "31055433968",
+    "data_inicio": {
+      "$date": "2025-09-09T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "valor_contrato": 2780.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002219312",
+        "nome": "João Brito",
+        "data_nascimento": {
+          "$date": "2018-05-17T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50002228485",
+        "nome": "Lucas Brito",
+        "data_nascimento": {
+          "$date": "2000-03-07T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50002237658",
+        "nome": "João Brito",
+        "data_nascimento": {
+          "$date": "1945-04-09T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 3,
+        "quantidade": 1,
+        "valor": 600.0
+      },
+      {
+        "id_recurso": 8,
+        "quantidade": 40,
+        "valor": 200.0
+      },
+      {
+        "id_recurso": 10,
+        "quantidade": 1,
+        "valor": 800.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 140,
+        "valor": 231.67,
+        "data_pagamento": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 141,
+        "valor": 231.67,
+        "data_pagamento": {
+          "$date": "2025-10-12T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 142,
+        "valor": 231.67,
+        "data_pagamento": {
+          "$date": "2025-11-13T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 143,
+        "valor": 231.67,
+        "data_pagamento": {
+          "$date": "2025-12-11T00:00:00Z"
+        },
+        "forma_pagamento": "boleto",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 22,
+    "cliente_cpf": "31063353839",
+    "data_inicio": {
+      "$date": "2025-10-25T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-10-25T00:00:00Z"
+    },
+    "valor_contrato": 5710.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002346834",
+        "nome": "Rita Queiroz",
+        "data_nascimento": {
+          "$date": "2012-04-03T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-10-25T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50002356007",
+        "nome": "Rita Queiroz",
+        "data_nascimento": {
+          "$date": "1945-04-09T00:00:00Z"
+        },
+        "parentesco": "mae",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-10-25T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50002365180",
+        "nome": "Marina Queiroz",
+        "data_nascimento": {
+          "$date": "1946-06-04T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-10-25T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 144,
+        "valor": 475.83,
+        "data_pagamento": {
+          "$date": "2025-10-30T00:00:00Z"
+        },
+        "forma_pagamento": "dinheiro",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 145,
+        "valor": 475.83,
+        "data_pagamento": {
+          "$date": "2025-11-26T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 146,
+        "valor": 475.83,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  },
+  {
+    "_id": 23,
+    "cliente_cpf": "31071272681",
+    "data_inicio": {
+      "$date": "2025-11-08T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "valor_contrato": 2400.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002474356",
+        "nome": "Mateus Lopes",
+        "data_nascimento": {
+          "$date": "2004-06-02T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-11-08T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 1,
+        "quantidade": 1,
+        "valor": 1200.0
+      },
+      {
+        "id_recurso": 6,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 147,
+        "valor": 200.0,
+        "data_pagamento": {
+          "$date": "2025-11-12T00:00:00Z"
+        },
+        "forma_pagamento": "cartao de debito",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 148,
+        "valor": 200.0,
+        "data_pagamento": {
+          "$date": "2025-12-13T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 24,
+    "cliente_cpf": "31079191606",
+    "data_inicio": {
+      "$date": "2025-11-19T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "valor_contrato": 4880.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002583532",
+        "nome": "Mateus Almeida",
+        "data_nascimento": {
+          "$date": "2012-10-19T00:00:00Z"
+        },
+        "parentesco": "filho",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-11-19T00:00:00Z"
+        },
+        "data_obito": null
+      },
+      {
+        "cpf": "50002592705",
+        "nome": "Otávio Almeida",
+        "data_nascimento": {
+          "$date": "1942-02-09T00:00:00Z"
+        },
+        "parentesco": "pai",
+        "valor_adicional_dependente": 180.0,
+        "data_inicio": {
+          "$date": "2025-11-19T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      },
+      {
+        "id_recurso": 14,
+        "quantidade": 1,
+        "valor": 700.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 149,
+        "valor": 406.67,
+        "data_pagamento": {
+          "$date": "2025-11-21T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      },
+      {
+        "id_pagamento": 150,
+        "valor": 406.67,
+        "data_pagamento": {
+          "$date": "2025-12-22T00:00:00Z"
+        },
+        "forma_pagamento": "pix",
+        "status": "pago"
+      }
+    ]
+  },
+  {
+    "_id": 25,
+    "cliente_cpf": "31087111482",
+    "data_inicio": {
+      "$date": "2025-12-03T00:00:00Z"
+    },
+    "data_termino": {
+      "$date": "2026-12-03T00:00:00Z"
+    },
+    "valor_contrato": 5000.0,
+    "status": "ativo",
+    "data_obito": null,
+    "dependentes": [
+      {
+        "cpf": "50002701881",
+        "nome": "Pedro Cardoso",
+        "data_nascimento": {
+          "$date": "2017-02-26T00:00:00Z"
+        },
+        "parentesco": "filha",
+        "valor_adicional_dependente": 150.0,
+        "data_inicio": {
+          "$date": "2025-12-03T00:00:00Z"
+        },
+        "data_obito": null
+      }
+    ],
+    "recursos": [
+      {
+        "id_recurso": 2,
+        "quantidade": 1,
+        "valor": 3500.0
+      },
+      {
+        "id_recurso": 11,
+        "quantidade": 1,
+        "valor": 1000.0
+      },
+      {
+        "id_recurso": 13,
+        "quantidade": 1,
+        "valor": 350.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "id_pagamento": 151,
+        "valor": 416.67,
+        "data_pagamento": null,
+        "forma_pagamento": null,
+        "status": "pendente"
+      }
+    ]
+  }
+]
